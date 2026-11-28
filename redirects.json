@@ -22,6 +22,9 @@
     { "from": "/philosophy", "to": "https://meshrahman.com/reading", "status": 301, "note": "Pillar, reading structure survives as /reading spine" },
     { "from": "/book-notes", "to": "https://meshrahman.com/reading", "status": 301, "note": "Thin pages fold into /reading" },
     { "from": "/atomic-habits", "to": "https://meshrahman.com/reading", "status": 301, "note": "Thin pages fold into /reading" },
+    { "from": "/book", "to": "https://meshrahman.com/reading", "status": 301, "note": "Ghost book-notes index. Found in GSC export 2026-11-28 (53 impressions), was falling through to defaultTarget" },
+    { "from": "/book/atomic-habits", "to": "https://meshrahman.com/reading", "status": 301, "note": "Actual Ghost path of the Atomic Habits notes (GSC 2026-11-28, 32 impressions); /atomic-habits above never matched it" },
+    { "from": "/author/meshael", "to": "https://meshrahman.com/about", "status": 301, "note": "Ghost author archive (GSC 2026-11-28, 22 impressions)" },
     { "from": "/newsletter", "to": "https://informalengineer.com/newsletter", "status": 301, "note": "Founder Design Handbook becomes Lab Notes" },
     { "from": "/freelance", "status": 410, "note": "Retired on purpose (D6: consultancy out). 410 Gone is the correct, honest signal" }
   ]

@@ -12,9 +12,11 @@ routes = [
 ]
 
 [vars]
-# "log" = compute + log the verdict, pass through to origin (current state).
-# "enforce" = actually 301/410. Flip via PR at cutover (04-migration §6.6).
-MODE = "log"
+# "log" = compute + log the verdict, pass through to origin.
+# "enforce" = actually 301/410 (current state). Flipped 2026-11-28 at cutover
+# (04-migration §6.6): the Ghost origin was already returning 522, so
+# pass-through was serving errors on every old URL.
+MODE = "enforce"
 
 # Persist logs in the Cloudflare dashboard (Workers & Pages > meshaelr-redirects
 # > Logs), so mapping validation doesn't require a live `wrangler tail`.
